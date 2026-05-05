@@ -1,0 +1,160 @@
+[[libsie_z]]
+arch = "aarch64"
+git-tree-sha1 = "31debc452a18b5a4347a90b6247f78570c26b849"
+os = "macos"
+
+    [[libsie_z.download]]
+    sha256 = "4b42dff38153d7b00cf88ded8b58a4b1783a161a58148af1dc54f6b454cdfb87"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.aarch64-apple-darwin.tar.gz"
+[[libsie_z]]
+arch = "aarch64"
+git-tree-sha1 = "af93861bf51d72b95f18eee7bccbb19c706d7c76"
+libc = "glibc"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "1dcc67ad8a921dc76216a7d416c8283590889007a162c395369da2057092bfc2"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.aarch64-linux-gnu.tar.gz"
+[[libsie_z]]
+arch = "aarch64"
+git-tree-sha1 = "784f368e0fc92e818cbfe2bb598f530af82c5d26"
+libc = "musl"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "d03aeacbff04d218df67f9b0e4ed29683adf8f4a132f501e02ceca0e09a5896c"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.aarch64-linux-musl.tar.gz"
+[[libsie_z]]
+arch = "aarch64"
+git-tree-sha1 = "c8b7e83ee2288ad3acd8fbcc09808d4493791316"
+os = "freebsd"
+
+    [[libsie_z.download]]
+    sha256 = "01401e24fc404cc0413fb4605992c33cc2a551f7aacd388c31be15367b78681a"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.aarch64-unknown-freebsd.tar.gz"
+[[libsie_z]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "010ee2f75b3d737d2a507cb65596f66c93547358"
+libc = "glibc"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "35b6065cfac46ff4c352ff2b3db834dacd2bea2411808c349d40db1ba7db348a"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.armv6l-linux-gnueabihf.tar.gz"
+[[libsie_z]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "9815909ba24ac425167da14e69408864e5853f5e"
+libc = "musl"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "949a0bef33b9c73eed31bb6fdcf064c096679bc9c231dbe4a2f74f3247207b82"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.armv6l-linux-musleabihf.tar.gz"
+[[libsie_z]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "010ee2f75b3d737d2a507cb65596f66c93547358"
+libc = "glibc"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "35b6065cfac46ff4c352ff2b3db834dacd2bea2411808c349d40db1ba7db348a"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.armv7l-linux-gnueabihf.tar.gz"
+[[libsie_z]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "9815909ba24ac425167da14e69408864e5853f5e"
+libc = "musl"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "949a0bef33b9c73eed31bb6fdcf064c096679bc9c231dbe4a2f74f3247207b82"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.armv7l-linux-musleabihf.tar.gz"
+[[libsie_z]]
+arch = "i686"
+git-tree-sha1 = "47c3e90cbd6d2560c0584eaa4e5323ef85ab1d3c"
+libc = "glibc"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "0d92e810690b650c1f54507beec9cfffead975fc921b384931720787b68c702c"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.i686-linux-gnu.tar.gz"
+[[libsie_z]]
+arch = "i686"
+git-tree-sha1 = "1d8e187ed47ad9cc2c843c36283bab54d66f7c3e"
+libc = "musl"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "b4bbbebe73ee24af4c82bc64965b9c9ae4edafb5f605bbd35a31ff1ff3a193a4"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.i686-linux-musl.tar.gz"
+[[libsie_z]]
+arch = "i686"
+git-tree-sha1 = "0928c2aa92989b2cb769a68ce79ca91d1899896f"
+os = "windows"
+
+    [[libsie_z.download]]
+    sha256 = "004b7c9724517a9e9a43fccb32347bfb319dba448158fe98c4efd7751565b09e"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.i686-w64-mingw32.tar.gz"
+[[libsie_z]]
+arch = "powerpc64le"
+git-tree-sha1 = "4154493070c897766e232db5241094af48cd9907"
+libc = "glibc"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "4394c1fc5179c650f9c8ccf6b5f713946421da38af4e5af8bece4317936acc53"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.powerpc64le-linux-gnu.tar.gz"
+[[libsie_z]]
+arch = "riscv64"
+git-tree-sha1 = "975ae2b7c7258f76e215988353ca298345c0a862"
+libc = "glibc"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "c154568af38f9d18f9b1ad1ef8047d4e29deb1c8331c79f2500b07d3628a9757"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.riscv64-linux-gnu.tar.gz"
+[[libsie_z]]
+arch = "x86_64"
+git-tree-sha1 = "cf2388171427a0648d252421fdb0f5b486cbcf08"
+os = "macos"
+
+    [[libsie_z.download]]
+    sha256 = "15870db524e5bb604218501dc90e979e875bddb1313456c5a18b95749b75c867"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.x86_64-apple-darwin.tar.gz"
+[[libsie_z]]
+arch = "x86_64"
+git-tree-sha1 = "4913a54351b3e18ade82b20ae7dccea055c87ab4"
+libc = "glibc"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "32e7d12187215e8858fbb53addecfbc682647972824329fbf2c7a382c8358003"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.x86_64-linux-gnu.tar.gz"
+[[libsie_z]]
+arch = "x86_64"
+git-tree-sha1 = "906ee0d59f34385118aaa33220491c63fb444947"
+libc = "musl"
+os = "linux"
+
+    [[libsie_z.download]]
+    sha256 = "a7d32c7b899abde523a81c6dfbbf971df1802c545ba437f1027fc6818b30d0ad"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.x86_64-linux-musl.tar.gz"
+[[libsie_z]]
+arch = "x86_64"
+git-tree-sha1 = "4f24b019e130135df6a95fb6062ac0b5cfd4cac7"
+os = "freebsd"
+
+    [[libsie_z.download]]
+    sha256 = "3ac82c2e50709b37b4e928fb6fa859b15d22972f7d667374df172f47ebd39d7d"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.x86_64-unknown-freebsd.tar.gz"
+[[libsie_z]]
+arch = "x86_64"
+git-tree-sha1 = "4fab8b4a7f44c809a2067aa1e80528495c0fd276"
+os = "windows"
+
+    [[libsie_z.download]]
+    sha256 = "4aafdddd582201006efb25f909034d75a516425756d76435355bd6a8d87872a5"
+    url = "https://github.com/JuliaBinaryWrappers/libsie_z_jll.jl/releases/download/libsie_z-v0.3.3+0/libsie_z.v0.3.3.x86_64-w64-mingw32.tar.gz"
